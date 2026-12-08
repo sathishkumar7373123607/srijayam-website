@@ -21,7 +21,60 @@
 <link rel="icon" href="images/logo.webp">
 
 <style>
-.gallery { padding: 30px 16px; text-align: center; }
+/* Hero background: images/flex-bg.jpg irundhal theriyum, illaiyenil color mattum */
+.hero {
+    background-color: #14205c;
+    background-image:
+        linear-gradient(135deg, rgba(20, 32, 92, 0.88), rgba(122, 27, 110, 0.72)),
+        url("images/flex-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 75vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 16px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.hero-content { max-width: 760px; margin: 0 auto; color: #fff; }
+.hero-content h1, .hero-content p { color: #fff; }
+.hero-content p { margin: 0 auto 16px; }
+.hero-content .btn { display: inline-block; margin: 8px; }
+
+.services, .gallery, .contact { padding: 45px 16px; text-align: center; color: #222; }
+.services { background: #fff7ef; }
+.gallery  { background: #ffffff; }
+.contact  { background: #eef2ff; }
+.services h2, .gallery h2, .contact h2 { color: #14205c; margin: 10px 0 22px; }
+
+.services ul, .services ol {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 35px;
+    max-width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+.services li {
+    background: #fff;
+    padding: 14px 20px;
+    margin: 0;
+    border-radius: 8px;
+    border-left: 4px solid #ff6600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.services ol { counter-reset: step; }
+.services ol li { counter-increment: step; }
+.services ol li::before { content: counter(step) ". "; font-weight: bold; color: #ff6600; }
+.services a, .contact a { color: #14205c; }
+
+footer { background: #14205c; color: #fff; text-align: center; padding: 20px 16px; }
+footer p { color: #fff; }
+
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
